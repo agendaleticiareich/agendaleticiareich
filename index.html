@@ -46,7 +46,7 @@ const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4)
 const fd=d=>d?new Date(d+'T12:00').toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'short'}):'';
 const pet=id=>S.pets.find(p=>p.id==id)||{nome:'?',tutor:'',tel:'',end:''};
 const wa=(tel,t)=>{let n=String(tel||'').replace(/\D/g,'');if(n.length<=11)n='55'+n;return 'https://wa.me/'+n+'?text='+encodeURIComponent(t)};
-const map=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a);
+const map=a=>'https://waze.com/ul?q='+encodeURIComponent(a)+'&navigate=yes';
 const V=id=>$('#'+id).value.trim();
 function open(h){$('#sc').innerHTML=h;$('#sh').classList.add('on')}
 function closeSheet(){$('#sh').classList.remove('on')}
